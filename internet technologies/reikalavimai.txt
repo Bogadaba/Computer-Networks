@@ -1,0 +1,5 @@
+my task is to create servers to complete my task:
+i need to create a cencorship server that checks all servers related to it(i gave you the server code). 
+this cencoring server should check all server chats to find blacklisted words(hardcoded).
+if a user said a blacklisted word they get a warning, 
+the second time they type it they get banned (noone with that user name can access any server not just the one they got banned on)
